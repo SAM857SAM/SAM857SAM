@@ -20,12 +20,14 @@ This profile is my technical gallery: credentials, education, practical labs, pr
 <p align="center"><strong>Click any badge to open its official Credly verification page.</strong></p>
 
 <table>
-  <tr>
-    <td align="center" bgcolor="#FFFFFF" width="25%"><a href="https://www.credly.com/badges/74512d2c-2295-42d0-89b9-6c6a829872ae/public_url"><img src="badges/ccst-cybersecurity.png" width="135" alt="Cisco CCST Cybersecurity"></a></td>
-    <td align="center" bgcolor="#FFFFFF" width="25%"><a href="https://www.credly.com/badges/85aa9d6a-fcfb-477a-999f-25d93e9adc7e/public_url"><img src="badges/ccst-networking.png" width="135" alt="Cisco CCST Networking"></a></td>
-    <td align="center" bgcolor="#FFFFFF" width="25%"><a href="https://www.credly.com/badges/cb02c7fd-f2e4-4b6b-af3c-797d9eb3feb2/public_url"><img src="badges/ccst-it-support.png" width="135" alt="Cisco CCST IT Support"></a></td>
-    <td align="center" bgcolor="#FFFFFF" width="25%"><a href="https://www.credly.com/badges/49d84934-568a-4391-a0a4-4d6a242b43a4/public_url"><img src="badges/nsst.png" width="135" alt="Network Security Support Technician"></a></td>
-  </tr>
+ <table>
+<tr>
+<td align="center" background="badges/white-background.png" width="180" height="180"><a href="https://www.credly.com/badges/74512d2c-2295-42d0-89b9-6c6a829872ae/public_url"><img src="badges/ccst-cybersecurity.png" width="150" alt="Cisco CCST Cybersecurity"></a></td>
+<td align="center" background="badges/white-background.png" width="180" height="180"><a href="https://www.credly.com/badges/85aa9d6a-fcfb-477a-999f-25d93e9adc7e/public_url"><img src="badges/ccst-networking.png" width="150" alt="Cisco CCST Networking"></a></td>
+<td align="center" background="badges/white-background.png" width="180" height="180"><a href="https://www.credly.com/badges/cb02c7fd-f2e4-4b6b-af3c-797d9eb3feb2/public_url"><img src="badges/ccst-it-support.png" width="150" alt="Cisco CCST IT Support"></a></td>
+<td align="center" background="badges/white-background.png" width="180" height="180"><a href="https://www.credly.com/badges/49d84934-568a-4391-a0a4-4d6a242b43a4/public_url"><img src="badges/nsst.png" width="150" alt="Network Security Support Technician"></a></td>
+</tr>
+  </table>
 </table>
 
 | Professional credential | Issuer | Status |
