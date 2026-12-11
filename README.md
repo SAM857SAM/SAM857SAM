@@ -94,24 +94,24 @@ ISC2 Candidate is displayed separately because it is a candidate-status badge ra
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/SAM857SAM/SAM.LAB">SAM.LAB — Enterprise Home Lab</a></h3>
+      <h3><a href="https://samyord.com/project-home-lab.html">SAM.LAB — Enterprise Home Lab</a></h3>
       <p>Enterprise-style practice environment built around pfSense, Windows Server 2022, Active Directory, DNS, DHCP, Hyper-V, DMZ networking, VPN access, Group Policy, and security monitoring.</p>
       <p><code>pfSense</code> <code>Windows Server</code> <code>Active Directory</code> <code>Hyper-V</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Student Support Kiosk</h3>
+      <h3><a href="https://samyord.com/coming-soon.html">Student Support Kiosk</a></h3>
       <p>Python and Tkinter self-service support application with 25+ help categories, QR codes, and JSON activity logging for after-hours student assistance.</p>
       <p><code>Python</code> <code>Tkinter</code> <code>JSON</code> <code>Support Automation</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Multilingual Technology Video Guides</h3>
+      <h3><a href="https://services.saintpaul.edu/TDClient/117/Portal/KB/Category/1061/How-To-Student-Video-Instructions">Multilingual Technology Video Guides</a></h3>
       <p>Technology instructions delivered through approximately 45–50 support videos in seven languages to improve access to common student services.</p>
       <p><code>Documentation</code> <code>Accessibility</code> <code>User Support</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Technology Orientation Knowledge Base</h3>
+      <h3><a href="https://services.saintpaul.edu/TDClient/117/Portal/KB/Article/9075/Student-Technology-Resources-A-Quick-Guide-to-Accessing-Technology-Resources">Technology Orientation Knowledge Base</a></h3>
       <p>TeamDynamix knowledge base that introduces new students to essential technology services and common support procedures.</p>
       <p><code>TeamDynamix</code> <code>Knowledge Base</code> <code>Technical Writing</code></p>
     </td>
